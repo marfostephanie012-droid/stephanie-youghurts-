@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fresh homemade yoghurts made in small batches by Stephanie.">
+  <title>Stephanie's Homemade Yoghurts</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html">🥛 Stephanie's Yoghurts</a>
+      <nav aria-label="Main navigation" class="nav-actions">
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu">☰ Menu</button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="products.html">Our Yoghurts</a></li>
+          <li><a href="contact.html">Order</a></li>
+        </ul>
+        <button class="icon-btn" id="theme-toggle" aria-pressed="false">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Creamy yoghurt, made by hand with love</h1>
+          <p>Hi, I'm Stephanie! I make every batch of yoghurt myself in my own kitchen, using fresh milk, real fruit and no artificial flavours. Taste the difference homemade makes.</p>
+          <p>
+            <a class="btn" href="products.html">See the flavours</a>
+            <a class="btn btn-outline" href="contact.html">Place an order</a>
+          </p>
+        </div>
+        <img class="hero-img" src="hero.svg" alt="A bowl of creamy white yoghurt topped with strawberries and mint leaves" width="500" height="400">
+      </div>
+    </section>
+
+    <section aria-labelledby="why-heading">
+      <div class="container">
+        <h2 class="section-title" id="why-heading">Why you'll love it</h2>
+        <div class="card-grid">
+          <article class="card feature">
+            <div class="emoji" aria-hidden="true">🥛</div>
+            <h3>Small batches</h3>
+            <p>Made fresh every few days, so it's never sitting on a shelf for weeks.</p>
+          </article>
+          <article class="card feature">
+            <div class="emoji" aria-hidden="true">🍓</div>
+            <h3>Real fruit</h3>
+            <p>Strawberries, mangoes and blueberries, blended in. No artificial flavours.</p>
+          </article>
+          <article class="card feature">
+            <div class="emoji" aria-hidden="true">🏠</div>
+            <h3>Made at home</h3>
+            <p>Every cup is made, packed and labelled by me, Stephanie.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <img class="hero-img" src="plain.svg" alt="A cup of plain Greek-style yoghurt" width="300" height="300">
+        <div>
+          <h2 id="about-heading">About Stephanie</h2>
+          <p>I started making yoghurt for my family and friends kept asking for more. Today I sell my yoghurts to neighbours and customers who want something fresh and wholesome.</p>
+          <p>Ready to try some? Pick your favourites and send me an order. I'll confirm the details with you personally.</p>
+          <a class="btn" href="contact.html">Order now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Stephanie's Homemade Yoghurts. Made with love.</p>
+    </div>
+  </footer>
+</body>
+</html>

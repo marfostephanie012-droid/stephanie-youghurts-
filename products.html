@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Stephanie's homemade yoghurt flavours and prices.">
+  <title>Our Yoghurts | Stephanie's Homemade Yoghurts</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html">🥛 Stephanie's Yoghurts</a>
+      <nav aria-label="Main navigation" class="nav-actions">
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu">☰ Menu</button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" aria-current="page">Our Yoghurts</a></li>
+          <li><a href="contact.html">Order</a></li>
+        </ul>
+        <button class="icon-btn" id="theme-toggle" aria-pressed="false">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Yoghurts</h1>
+        <p>Every flavour is made fresh by hand. Prices are per 250ml cup.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="menu-heading">
+      <div class="container">
+        <h2 class="section-title" id="menu-heading">Choose your flavour</h2>
+
+        <div class="filters" role="group" aria-label="Filter yoghurts by type">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="plain" aria-pressed="false">Plain</button>
+          <button class="filter-btn" data-filter="fruit" aria-pressed="false">Fruity</button>
+          <button class="filter-btn" data-filter="sweet" aria-pressed="false">Sweet</button>
+        </div>
+
+        <p class="cart-bar" aria-live="polite">
+          Your list: <span id="cart-count">0</span> cup(s) &middot; GH₵ <span id="cart-total">0.00</span>
+          &middot; <a href="contact.html">Send my order</a>
+        </p>
+
+        <div class="card-grid">
+          <article class="card product" data-type="plain">
+            <img src="plain.svg" alt="Cup of plain Greek-style yoghurt" width="300" height="300">
+            <div class="card-body">
+              <h3>Plain Greek</h3>
+              <p>Thick, tangy and high in protein. Great with fruit or honey.</p>
+              <span class="price">GH₵ 15.00</span>
+              <button class="btn add-btn" data-price="15">Add to list</button>
+            </div>
+          </article>
+
+          <article class="card product" data-type="fruit">
+            <img src="strawberry.svg" alt="Cup of pink strawberry yoghurt with a strawberry on top" width="300" height="300">
+            <div class="card-body">
+              <h3>Strawberry</h3>
+              <p>Blended with fresh strawberries for a bright, fruity taste.</p>
+              <span class="price">GH₵ 18.00</span>
+              <button class="btn add-btn" data-price="18">Add to list</button>
+            </div>
+          </article>
+
+          <article class="card product" data-type="fruit">
+            <img src="mango.svg" alt="Cup of golden mango yoghurt with a slice of mango on top" width="300" height="300">
+            <div class="card-body">
+              <h3>Mango</h3>
+              <p>Smooth and tropical, made with ripe local mangoes.</p>
+              <span class="price">GH₵ 18.00</span>
+              <button class="btn add-btn" data-price="18">Add to list</button>
+            </div>
+          </article>
+
+          <article class="card product" data-type="fruit">
+            <img src="blueberry.svg" alt="Cup of purple blueberry yoghurt topped with blueberries" width="300" height="300">
+            <div class="card-body">
+              <h3>Blueberry</h3>
+              <p>Rich purple swirls of blueberry in creamy yoghurt.</p>
+              <span class="price">GH₵ 20.00</span>
+              <button class="btn add-btn" data-price="20">Add to list</button>
+            </div>
+          </article>
+
+          <article class="card product" data-type="sweet">
+            <img src="vanilla.svg" alt="Cup of cream-coloured honey and vanilla yoghurt with a drizzle of honey" width="300" height="300">
+            <div class="card-body">
+              <h3>Honey &amp; Vanilla</h3>
+              <p>Gently sweetened with honey and a touch of vanilla.</p>
+              <span class="price">GH₵ 18.00</span>
+              <button class="btn add-btn" data-price="18">Add to list</button>
+            </div>
+          </article>
+
+          <article class="card product" data-type="sweet">
+            <img src="coconut.svg" alt="Cup of white coconut yoghurt sprinkled with coconut flakes" width="300" height="300">
+            <div class="card-body">
+              <h3>Coconut</h3>
+              <p>Sweet and creamy with toasted coconut flakes.</p>
+              <span class="price">GH₵ 20.00</span>
+              <button class="btn add-btn" data-price="20">Add to list</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Stephanie's Homemade Yoghurts. Made with love.</p>
+    </div>
+  </footer>
+</body>
+</html>
